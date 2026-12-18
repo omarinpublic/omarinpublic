@@ -15,6 +15,7 @@ I'm the founder of **[Saywork](https://getsaywork.com)**: AI infrastructure for 
 
 ### Projects
 - [SayCode](https://github.com/omarinpublic/Saycode): autonomous coding agent that writes, tests and verifies its own work
+- [VisualFram](https://github.com/omarinpublic/visualframapp): a unified AI production studio for images, video and design
 - [vibe-security-skill](https://github.com/omarinpublic/vibe-security-skill): finds the security holes AI coding assistants leave in apps
 - [retro-focus-blocker](https://github.com/omarinpublic/retro-focus-blocker): a retro Chrome extension that blocks distracting sites while you focus
 
