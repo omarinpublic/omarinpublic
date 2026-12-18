@@ -1,8 +1,15 @@
 # Hi, I'm Omar 👋
 
-I build **[Saywork](https://getsaywork.com)**, an AI worker that does your computer work: in your browser, your desktop apps and the cloud. You say what you need, it does it.
+I build **[Saywork](https://getsaywork.com)**: AI workers for people, and the AI infrastructure startups build on.
 
-I also build **[SayCode](https://github.com/omar-adel-fathy/Saycode)**, an AI coder for the terminal and VS Code that plans, edits, runs, tests and checks its own work.
+**For startups:** everything an AI product needs in one place, one API and one bill:
+- **AI agents** ready for production: customer support, calling bots, sales
+- **Cloud computers for agents** that browse, run and work in the background, deployed with one click
+- **Arabic + English transcription**, including Egyptian, Gulf and Levantine dialects and mixed Arabic/English speech
+
+**For people:** Saywork, an AI worker that does your computer work. And startups can put it inside their own products for their users.
+
+I also build **[SayCode](https://github.com/omar-adel-fathy/Saycode)**, an AI coder for the terminal and VS Code.
 
 I'm building all of it in public: what works, what breaks, and the real numbers.
 
